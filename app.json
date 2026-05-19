@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "ClauseClear",
+    "slug": "clauseclear",
+    "scheme": "clauseclear",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F3EE"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ClauseClear uses your photos only when you choose a document image to explain.",
+          "cameraPermission": "ClauseClear uses your camera only when you choose to scan a document."
+        }
+      ]
+    ]
+  }
+}
+
